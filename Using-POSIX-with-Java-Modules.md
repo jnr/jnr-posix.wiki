@@ -8,7 +8,7 @@ When running on a Java version that limits reflective operations across Java mod
 If you are running with jnr-posix on the normal Java classpath, the following command line flags should open up these packages:
 
 ```
-java --add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.base/java.io=ALL-UNNAMED <rest of command line>
+java --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED <rest of command line>
 ```
 
 If you run with jnr-posix as a module (using `--module-path`) change `ALL-UNNAMED` to `org.jnrproject.posix`.
